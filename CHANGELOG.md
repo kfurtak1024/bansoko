@@ -5,7 +5,10 @@ All notable changes to Bansoko are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [2.1.0] - 2026-12-03
+
+A fixes release, and the move to Pyxel 3. The levels, rules and art are
+unchanged, and existing profiles carry over.
 
 ### Fixed
 
@@ -26,7 +29,10 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Pyxel is capped below version 4. The game runs on Pyxel 3.
+- The game requires Pyxel 3: at least 3.0, and below version 4.
+- itch.io downloads are archives named `bansoko-linux-x86-64.zip` and
+  `bansoko-win-x86-64.zip`, with the licence included, instead of a bare
+  executable.
 - The resource builder exits with an error and leaves the previous output in
   place when a build fails; it used to report success and truncate the
   metadata file. It also refuses a level that is not enclosed by walls.
@@ -111,6 +117,7 @@ First stable release, built on Pyxel 1.4.3.
 - Player profile storing progress and best scores.
 - Resource builder allowing the game to be modified.
 
+[2.1.0]: https://github.com/kfurtak1024/bansoko/releases/tag/v2.1.0
 [2.0.0]: https://github.com/kfurtak1024/bansoko/releases/tag/v2.0.0
 [1.2.1]: https://github.com/kfurtak1024/bansoko/releases/tag/v1.2.1
 [1.2.0]: https://github.com/kfurtak1024/bansoko/releases/tag/v.1.2.0
