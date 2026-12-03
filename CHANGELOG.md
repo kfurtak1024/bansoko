@@ -26,7 +26,7 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Pyxel is capped below version 4. The game runs on Pyxel 3.
+- The game requires Pyxel 3: at least 3.0, and below version 4.
 - The resource builder exits with an error and leaves the previous output in
   place when a build fails; it used to report success and truncate the
   metadata file. It also refuses a level that is not enclosed by walls.
