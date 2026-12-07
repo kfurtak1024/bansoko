@@ -5,7 +5,7 @@ All notable changes to Bansoko are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project adheres to [Semantic Versioning](https://semver.org/).
 
-## [2.1.0] - 2026-12-03
+## [2.1.0] - 2026-12-07
 
 A fixes release, and the move to Pyxel 3. The levels, rules and art are
 unchanged, and existing profiles carry over.
