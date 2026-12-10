@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -715,16 +715,16 @@ wheels = [
 
 [[package]]
 name = "pyxel"
-version = "3.0.5"
+version = "3.0.6"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f5/a2/22cbe5ce089df775e05b6a296e5bc304a09c75c9c5292cefcd872a2a76c0/pyxel-3.0.5-cp311-abi3-macosx_10_13_x86_64.whl", hash = "sha256:e5a8fbf8db8e21ef349c4a47f9c52ca00bd805532ee6be31d60e27266ea6d47f", size = 9112641, upload-time = "2026-11-28T15:46:08.885Z" },
-    { url = "https://files.pythonhosted.org/packages/28/5a/2aa3e831dae5358c42fc2dad22b33ea01c17c8eeef2cf7b0df90aa29cddd/pyxel-3.0.5-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:b5d1865bf2def0347a31e21baecfe1f6434e0c8d5263120687033660575cb9cf", size = 8613183, upload-time = "2026-11-28T15:46:11.545Z" },
-    { url = "https://files.pythonhosted.org/packages/09/20/1e5673a7bcf1d2b35d2125b9de29fbd26041a7cc4f7cb25f1b36d9f30899/pyxel-3.0.5-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:24588fbcfb81fc84a515e003ebb47de7243a9659e6fa8c579ba04bdd8c3fbcdd", size = 9217382, upload-time = "2026-11-28T15:46:13.777Z" },
-    { url = "https://files.pythonhosted.org/packages/41/27/f5bce52b2299e728cc507030f4af125170240e7f24fceafcfe87b0d7a8ee/pyxel-3.0.5-cp311-abi3-manylinux_2_28_armv7l.whl", hash = "sha256:329c6efa9c5414e7025a452d4bec41a8a7ffdda581860ce88ef96f6d9e4bc80a", size = 9352671, upload-time = "2026-11-28T15:46:16.157Z" },
-    { url = "https://files.pythonhosted.org/packages/93/4d/4f9fc3be135d55720a63042f5c737afacc164883bf0297cb27f3f62f11cc/pyxel-3.0.5-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:e08118db7e83719779234511799c7c31832c5c432a71db4ce5fe2d08d3e6530a", size = 9918851, upload-time = "2026-11-28T15:46:18.565Z" },
-    { url = "https://files.pythonhosted.org/packages/7a/a3/9312643c41ff538e0b05d47e7bf975f0ef9686dd6126d3cd719aae917941/pyxel-3.0.5-cp311-abi3-win32.whl", hash = "sha256:131b5ca1c632e83c0cc3f24ab139d7fa45f5bf20fad0583862e423d4e503c27a", size = 8706574, upload-time = "2026-11-28T15:46:21.11Z" },
-    { url = "https://files.pythonhosted.org/packages/78/25/a5ae46b85c66a17c02398c9a0cc11c04187a27c7a0fb00c8925a096287e5/pyxel-3.0.5-cp311-abi3-win_amd64.whl", hash = "sha256:f2fd749e6a4b367ef78c5604ccda53fbdd7c1249dc8d783e2a01560611b61abe", size = 9223902, upload-time = "2026-11-28T15:46:23.888Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/3a/47c7c8ad44e387f94317094b0a514c76124bcc67d3b05ee8bc568b650824/pyxel-3.0.6-cp311-abi3-macosx_10_13_x86_64.whl", hash = "sha256:3759c00054ed581924c0db67df8b7741078dde96209d92d47d94901c4b4e64f4", size = 9112614, upload-time = "2026-12-04T01:58:21.255Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/c9/88cb87850182dd4616ad4de63480098a1b994ca7c6b22c88ca26e9dd025d/pyxel-3.0.6-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:bc26029b07a6666dd49df1dc2a43b6f8ae17be091f3bf2f4d7b60a449e6deeaf", size = 8613205, upload-time = "2026-12-04T01:58:23.994Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/8c/6281dadcebd86b5fe75bce4fdc6156a754051b2170bb30b4d1e469cadf79/pyxel-3.0.6-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:a8874ec13580da98a34dac05cce944a8999f9405f9bc44de665ec9ecb11bcf40", size = 9218957, upload-time = "2026-12-04T01:58:26.296Z" },
+    { url = "https://files.pythonhosted.org/packages/54/05/76410e079ad33e9b5f01e4eb4c93aec92b202f9f9b9351169b7b0553e7f1/pyxel-3.0.6-cp311-abi3-manylinux_2_28_armv7l.whl", hash = "sha256:0c7b07f7b04ed144a7956f0ae9b226d7b55ba52785f98934f5c3e399aec66985", size = 9353765, upload-time = "2026-12-04T01:58:28.435Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/78/a5351a9efea4b025f90504154427bdd88e5620be988725a33f609ff2927f/pyxel-3.0.6-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:c15e9e4ff4bc63e3525270ca1f6236ed745c48531e3f726f36292290585cd97f", size = 9919208, upload-time = "2026-12-04T01:58:30.36Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/e1/28aa2571a5fa667339ae4e72995a53782c3242d57fb0eae607b25d98e92f/pyxel-3.0.6-cp311-abi3-win32.whl", hash = "sha256:f6598c5a542a6fbcdc1673817fc44f7b64fe4625e6ad685aed8456ae5e4a00d9", size = 8706580, upload-time = "2026-12-04T01:58:33.103Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/92/5965474b496f9a5c4fd8e85564323f3b1ed3dd425468a10ce466bf0d337b/pyxel-3.0.6-cp311-abi3-win_amd64.whl", hash = "sha256:b3be1df5f74c3338b00e5bba57b0b32b1455a261b6699ed4bda987bc52f4a73b", size = 9224025, upload-time = "2026-12-04T01:58:35.444Z" },
 ]
 
 [[package]]
